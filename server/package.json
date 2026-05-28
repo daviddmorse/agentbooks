@@ -1,0 +1,21 @@
+{
+  "name": "agentbooks-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "multer": "^2.1.1",
+    "pdf-parse": "^2.4.5",
+    "sql.js": "^1.11.0",
+    "xlsx": "^0.18.5"
+  }
+}

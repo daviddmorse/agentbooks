@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background-color: #F5F7FA;
+  color: #0F2137;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-family: 'DM Mono', ui-monospace, monospace;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md font-medium transition-colors text-sm;
+  }
+  .btn-primary {
+    @apply btn bg-kwred text-white hover:bg-kwred-600 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply btn bg-navy text-white hover:bg-navy-600;
+  }
+  .btn-ghost {
+    @apply btn bg-white border border-gray-200 text-navy hover:bg-gray-50;
+  }
+  .input, .select, textarea.input {
+    @apply w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm
+           focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy;
+  }
+  .label {
+    @apply block text-xs font-semibold text-navy-300 uppercase tracking-wide mb-1;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-card border border-gray-100;
+  }
+  .section-header {
+    @apply uppercase text-xs font-bold tracking-wider text-navy-300;
+  }
+}
