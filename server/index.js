@@ -1,3 +1,4 @@
+import './polyfills.js';   // Must be first — pdfjs-dist needs DOMMatrix/Path2D
 import express from 'express';
 import cors from 'cors';
 import path from 'path';
